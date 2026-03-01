@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: black;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  /* font-size: 14px; */
+}
+body {
+  max-width: 1040px;
+  margin-inline: auto;
+}
+.nav {
+  background-color: #ff6600;
+  display: flex;
+  padding: 50p 0;
+
+  justify-content: flex-start;
+  align-items: center;
+  list-style: none;
+}
+.nav-list {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+main {
+  background-color: rgb(189, 172, 149);
+  /* margin-top: 10px; */
+}
+.main-list {
+  text-decoration: none;
+}
+/* .main-list a {
+} */
+/* .p-li {
+  color: rgb(225, 17, 218);
+} */
+.hacker-news {
+  font-weight: 600;
+}
+ol {
+  list-style-position: inside;
+  padding-left: 0; /* убирает отступ слева */
+  margin-left: 0;
+}
